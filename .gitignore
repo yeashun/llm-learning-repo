@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+datasets/raw/*
+datasets/processed/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+evaluation/runs/*
+!evaluation/runs/.gitkeep
